@@ -1,0 +1,36 @@
+
+
+                          VAT Invoice                               
+===============================================================
+                             WeCare                             
+                       123 Lakeside Road                        
+                   Pokhara, Lakeside-6, Nepal                   
+===============================================================
+Email address: wecarepvtltd@gmail.com          Contact No: 9800000000
+===============================================================
+Invoice Number: INV-2025-05-14            Sales Date: 2025-05-14
+VAT Number: VAT123456789             Bill Issue Date: 2025-05-14
+
+--------------------------------------------------------------
+Buyer's Name: Shreyaz
+Buyer's Address: [Customer Address]
+Buyer's VAT Number: [Customer VAT Number]Buyer's Contact No: [Customer Contact No]
+
+--------------------------------------------------------------
+| No. | Description         | Qty | Unit Price | VAT %  | Net Amount | VAT Amount | Grand Total |
+--------------------------------------------------------------
+|  1 | Skin Cleanser        |    3 |    2520.00 |    13% |    7560.00 |     982.80 |      8542.80 |
+--------------------------------------------------------------
+Subtotal:                                       7560.00 rupees
+Total VAT:                                        982.80 rupees
+Total Amount Due:                                8542.80 rupees
+
+Bank Account Details:
+Account Name: WeCare Pvt. Ltd.
+Account Number: 1234567890
+Bank Name: Nabil Bank
+Branch: Lakeside Branch, Pokhara
+
+===============================================================
+                  Thank you for your business!                  
+===============================================================
